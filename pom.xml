@@ -15,6 +15,9 @@
 	<description>Student management REST API built with Spring Boot and PostgreSQL.</description>
 	<properties>
 		<java.version>17</java.version>
+		<sonar.projectKey>KavinduDeemantha_Spring-Boot-Student-Management-System</sonar.projectKey>
+		<sonar.organization>kavindudeemantha</sonar.organization>
+		<sonar.qualitygate.wait>true</sonar.qualitygate.wait>
 	</properties>
 	<dependencies>
 		<dependency>
