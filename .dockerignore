@@ -1,0 +1,13 @@
+.git
+.github
+.mvn
+.idea
+.vscode
+target
+build
+*.log
+.env
+.env.*
+!.env.example
+HELP.md
+README.md
